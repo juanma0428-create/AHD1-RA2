@@ -1,0 +1,51 @@
+.testimonios {
+    background-color: #808d8c;
+    width: 100%;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 80%;  
+    border-radius: 15px;  
+    background-color: #2ab274;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    box-sizing: border-box;
+    color: #e6e6e6; }
+
+
+.testimonios-info  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* padding */
+}
+
+.testimonios-container{
+    display: flex;
+    align-items: center;
+
+    
+}
+
+.testimonio-card{
+    background-color: #276444; 
+    margin: 30px 60px;
+    padding: 30px;    
+    border-radius: 15px ;
+    display: flex;
+    flex-direction: column;
+    align-items:center
+}
+
+.testimonio-card>div>img , .testimonio-card>div>p {
+    width: 100%;
+
+  
+}
+    

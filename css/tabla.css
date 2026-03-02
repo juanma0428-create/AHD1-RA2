@@ -1,0 +1,38 @@
+.agenda{
+    background: #808d8c;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.tabla-container{
+    width: 70%;
+    margin: 70px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+
+thead {
+  background-color: #243025;
+  color: white;
+}
+
+
+tbody tr:nth-child(odd) {
+  background-color: #559F80;
+  color: #55161d; 
+}
+
+tbody tr:nth-child(even) {
+  background-color: transparent;
+}
